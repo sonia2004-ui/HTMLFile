@@ -1,0 +1,23 @@
+.product-card {
+  width: 300px;
+  padding: 20px;
+  margin: 30px auto;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.product-image {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  margin: 10px;
+}
+
+.product-card button {
+  padding: 10px 20px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}

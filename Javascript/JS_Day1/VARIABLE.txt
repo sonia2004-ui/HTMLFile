@@ -1,0 +1,223 @@
+VARIABLE
+var studentAge
+var studentQualification
+var mobilePhone
+var userOffice
+var noteBook
+var userLaptop
+var chargeCable
+var userMobile
+var studentProfile
+var currentProfile
+var officeRoom
+var doorNumber
+var wholePrice
+var dressingTable
+var priceTag
+var pageNumber
+var doorDelivery
+var boxModel
+var deliveryDate
+var shoppingPrice
+var creamCake
+var bottleCap
+var hairClip
+var switchOn
+var switchOff
+var underLine
+var customerCare
+var tableForm
+var bedCoffee
+var waterCan
+var waterBottle
+var customerService
+var userText
+var chatBox
+var candleLight
+var userWatch
+var userPin
+var userPen
+var currentBill
+var userList
+var testPaper
+var numberList
+var appList
+var userForm
+var choiceForm
+var wallClock
+var dayOne
+var schoolBag
+ 
+
+CONSTANT
+const newsList
+const diningTable
+const bloodTest
+const ticketBooking
+const wishList
+const orderNumber
+const ticketCounter
+const handCraft
+const faceTracker
+const earPhone
+const digitalWatch
+const userCard
+const nameList
+const callList
+const wireBox
+const memberList
+const meterBox
+const taxRate
+const mockTest
+const userPlace
+const backDoor
+const googlePay
+const cookingTime
+const checkBox
+const birthDate
+const checkList
+const waterTank
+const examTime
+const fastTrack
+const fairType
+const lightBlub
+const ceilingFan
+const schoolBus
+const colorType
+const designTable
+const flowerPot
+const digitalPhone
+const mobileType
+const userType
+const colorLight
+const registerNumber
+const bookList
+const skinType
+const hairType
+const chatLock
+const backSpace
+const eventDate
+const evenNumber
+
+LETTER
+let userOption
+let studentOption
+let letterType
+let fourLines
+let capitalLetter
+let smallLetter
+let highpoint
+let coverLetter
+let lowPoint
+let fiveRows
+let sixColumns
+let postbox
+let smartwatch
+
+1.JAVASCRIPT
+JavaScript is a programming language used to create dynamic and interactive web pages.
+A JavaScript project normally contains files and folders.
+JavaScript code can be written in a separate .js file
+
+2. VARIABLE
+A variable is a named storage location used to store a value.
+var → Keyword
+username → Variable Name
+= → Assignment Operator
+"React" → Value.
+ 
+3.VARIABLE DECLARATION
+Declaration means creating a variable without assigning a value.
+Example:
+var username;
+Here:
+var → Keyword
+username → Variable Name
+This is called variable declaration.
+ 
+4.INITIALIZATION
+Initialization means assigning an initial value to a variable.
+Example:
+var username = "React";
+Here:
+var username → Declaration
+= "React" → Initialization / Assignment.
+
+5.WHAT IS AN ASSIGNMENT OPERATOR
+The assignment operator is:
+  =
+It is used to assign a value to a variable.
+Example:
+var username;
+username = "React";
+
+6.WHAT ARE VAR, LET AND CONST
+JavaScript has three main variable declaration keywords:
+var
+let
+const
+
+*VAR
+var is the traditional JavaScript variable declaration keyword.
+Example:
+var username = "React";
+
+*LET
+let was introduced in ES6.
+ES6 means ECMAScript 2015.
+Example:
+let city = "Chennai";
+
+*CONST
+const was also introduced in ES6.
+const is used when the variable binding should not be reassigned.
+Example:
+const course = "JavaScript";
+
+7.DIFFERNCE BETWEEN VAR,CONST AND LET
+*VAR – TRADITIONAL
+var is the older/traditional way of declaring variables.
+Example:
+var username = "React";
+var city = "Chennai";
+
+*LET – MODERN JAVASCRIPT
+let is used to declare variables whose value can be reassigned.
+Example:
+let username = "React";
+username = "JavaScript";
+
+*CONST – CONSTANT BINDING
+const is used when the variable should not be reassigned.
+Example:
+const course = "React";
+The following is not allowed:
+const course = "React";
+course = "JavaScript";
+
+8.ES6
+ES6 stands for ECMAScript 2015.
+ES6 introduced many modern JavaScript features.
+
+9.JAVASCRIPT ENGINE
+The browser contains a JavaScript Engine.
+The JavaScript Engine is responsible for understanding and executing JavaScript code.
+
+Examples:
+Chrome → V8 Engine
+Edge → V8 Engine
+Firefox → SpiderMonkey
+Safari → JavaScriptCore
+
+10.V8 ENGINE
+V8 is Google's JavaScript Engine.
+Chrome uses the V8 Engine to execute JavaScript.
+Basic process:
+JavaScript Code
+↓
+V8 Engine
+↓
+Execution
+↓
+Result.
+

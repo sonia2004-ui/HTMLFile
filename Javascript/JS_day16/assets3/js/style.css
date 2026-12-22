@@ -1,0 +1,12 @@
+.card {
+    width: 250px;
+    padding: 30px;
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+}
+
+.dark {
+    background-color: black;
+    color: white;
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Button Click</title>
+
+    <style>
+        .highlight {
+            font-size: 30px;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="heading">Hello JavaScript</h1>
+
+    <button id="btn">Click Me</button>
+
+    <script>
+        let heading = document.getElementById("heading");
+        let button = document.getElementById("btn");
+
+        button.addEventListener("click", function() {
+
+            // Change heading text
+            heading.textContent = "Button Clicked!";
+
+            // Change heading color
+            heading.style.color = "blue";
+
+            // Add CSS class
+            heading.classList.add("highlight");
+        });
+    </script>
+
+</body>
+</html>
+
+
+What happens?
+When you click Click Me:
+Heading text changes
+Heading color changes
+highlight CSS class is added
+
+Theory Questions
+
+1. What is DOM in JavaScript? Why do we need DOM?
+DOM (Document Object Model) is a programming interface that represents an HTML document as a tree of objects.
+We need DOM to:
+Select HTML elements
+Change text and content
+Change CSS styles
+Add/remove elements
+Handle events like button clicks
+
+2. Difference between HTML and DOM
+HTML:
+HTML is the markup used to create the structure of a webpage.
+DOM:
+DOM is the object representation of that HTML created by the browser, which JavaScript can manipulate.
+Example:
+HTML
+<h1>Hello</h1>
+Browser converts it into a DOM element that JavaScript can access and modify.
+
+3. What is the document object in JavaScript?
+The document object represents the HTML webpage.
+It is used to access and manipulate HTML elements.
+Example:
+document.getElementById("title");
+
+4. What are DOM selectors?
+DOM selectors are methods used to select HTML elements using JavaScript.
+Important selectors:
+document.getElementById()
+document.getElementsByClassName()
+document.getElementsByTagName()
+document.querySelector()
+document.querySelectorAll()
+
+5.
+getElementById()
+querySelector()
+Selects an element by ID
+Selects using CSS selector
+Uses only ID
+Can use ID, class, tag, etc.
+Returns one element
+Returns first matching element
+
+Example:
+document.getElementById("title");
+document.querySelector(".para");
+
+6. Difference between querySelector() and querySelectorAll()
+querySelector(): Selects the first matching element.
+document.querySelector(".para");
+querySelectorAll(): Selects all matching elements.
+document.querySelectorAll(".para");
+
+7. Difference between textContent, innerText, and innerHTML
+textContent → Gets/changes text content.
+heading.textContent = "Hello";
+innerText → Gets/changes visible text.
+heading.innerText = "Hello";
+innerHTML → Gets/changes HTML content.
+heading.innerHTML = "<b>Hello</b>";
+Simple difference:
+textContent → Text
+innerText   → Visible text
+innerHTML   → HTML + Text
+
+8. How can we change CSS style using JavaScript?
+Using the style property:
+let heading = document.getElementById("heading");
+
+heading.style.color = "red";
+heading.style.fontSize = "30px";
+Or by adding a CSS class:
+heading.classList.add("highlight");

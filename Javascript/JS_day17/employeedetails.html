@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Details</title>
+</head>
+<body>
+
+    <h2>Employee Details</h2>
+
+    <input type="text" id="employeeName" placeholder="Employee Name">
+    <input type="text" id="department" placeholder="Department">
+    <input type="number" id="salary" placeholder="Salary">
+
+    <button onclick="addEmployee()">Add Employee</button>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Salary</th>
+            </tr>
+        </thead>
+
+        <tbody id="employeeOutput"></tbody>
+    </table>
+
+    <script>
+
+        let employees = [];
+
+        function addEmployee() {
+
+            let name = document.getElementById("employeeName").value;
+            let department = document.getElementById("department").value;
+            let salary = document.getElementById("salary").value;
+
+            let employee = {
+                name: name,
+                department: department,
+                salary: salary
+            };
+
+            employees.push(employee);
+
+            document.getElementById("employeeOutput").innerHTML = "";
+
+            employees.forEach(function(employee) {
+
+                document.getElementById("employeeOutput").innerHTML += `
+                    <tr>
+                        <td>${employee.name}</td>
+                        <td>${employee.department}</td>
+                        <td>${employee.salary}</td>
+                    </tr>
+                `;
+
+            });
+        }
+
+    </script>
+
+</body>
+</html>

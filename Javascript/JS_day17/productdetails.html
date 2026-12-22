@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Details</title>
+</head>
+<body>
+
+    <h2>Product Details</h2>
+
+    <input type="text" id="productName" placeholder="Product Name">
+    <input type="number" id="price" placeholder="Price">
+    <input type="text" id="category" placeholder="Category">
+
+    <button onclick="addProduct()">Add Product</button>
+
+    <div id="productOutput"></div>
+
+    <script>
+
+        let products = [];
+
+        function addProduct() {
+
+            let name = document.getElementById("productName").value;
+            let price = document.getElementById("price").value;
+            let category = document.getElementById("category").value;
+
+            let product = {
+                name: name,
+                price: price,
+                category: category
+            };
+
+            products.push(product);
+
+            document.getElementById("productOutput").innerHTML = "";
+
+            products.forEach(function(product) {
+
+                document.getElementById("productOutput").innerHTML += `
+                    <div>
+                        <h3>${product.name}</h3>
+                        <p>Price: ₹${product.price}</p>
+                        <p>Category: ${product.category}</p>
+                        <hr>
+                    </div>
+                `;
+
+            });
+        }
+
+    </script>
+
+</body>
+</html>

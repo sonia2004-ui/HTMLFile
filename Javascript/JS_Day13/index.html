@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Task 1</title>
+</head>
+<body>
+
+    <h1 id="title">Original Heading</h1>
+
+    <p class="para">Paragraph 1</p>
+    <p class="para">Paragraph 2</p>
+    <p class="para">Paragraph 3</p>
+
+    <script>
+    
+        let heading = document.getElementById("title");
+
+        
+        heading.textContent = "Welcome to DOM";
+
+        
+        let paragraphs = document.querySelectorAll(".para");
+
+        
+        paragraphs.forEach(function(p, index) {
+            p.textContent = "This is paragraph " + (index + 1);
+        });
+    </script>
+
+    
+
+</body>
+</html>

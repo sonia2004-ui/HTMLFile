@@ -1,0 +1,22 @@
+.profile-card {
+  width: 300px;
+  padding: 20px;
+  margin: 30px auto;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.profile-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+
+.profile-card button {
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}

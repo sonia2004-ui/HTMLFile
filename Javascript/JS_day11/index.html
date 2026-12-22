@@ -1,0 +1,83 @@
+<script>
+    function processNumber(number, callback) {
+    let result = number * 2;
+    callback(result);
+}
+
+function display(value) {
+    console.log(value);
+}
+
+processNumber(5, display);
+</script>
+
+<script>
+    function createCounter() {
+    let count = 0;
+
+    return function() {
+        count++;
+        console.log(count);
+    };
+}
+
+let counter = createCounter();
+
+counter();
+counter();
+counter();
+</script>
+
+<script>
+    let numbers = [10, 20, 30, 40, 50];
+
+numbers.push(60);
+numbers.push(70);
+
+numbers.pop();
+
+console.log(numbers);
+</script>
+
+<script>
+    let numbers1 = [20, 30, 40, 50];
+
+numbers.unshift(10);
+
+numbers.shift();
+
+console.log(numbers);
+</script>
+
+<script>
+    const numbers = [10, 20, 30];
+
+let newArray = [];
+
+for (let i = 0; i < numbers.length; i++) {
+    newArray[i] = numbers[i];
+}
+
+newArray[numbers.length] = 40;
+
+console.log(newArray);
+</script>
+
+<script>
+    const fruits = ["Apple", "Mango", "Orange"];
+const vegetables = ["Carrot", "Potato"];
+
+fruits.push("Banana");
+
+fruits.pop();
+
+fruits.unshift("Grapes");
+
+fruits.shift();
+
+console.log("Length:", fruits.length);
+
+let result = fruits.concat(vegetables);
+
+console.log(result);
+</script>

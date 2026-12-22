@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loop through array</title>
+</head>
+<body>
+    <script>
+        
+let numbers = [10, 20, 30, 40, 50];
+
+for (let i = 0; i < numbers.length; i++) {
+    console.log(numbers[i]);
+}
+
+
+let students = ["Sonia", "Priya", "Divya", "Anu", "Kavi"];
+
+for (let i = 0; i < students.length; i++) {
+    console.log(students[i]);
+}
+
+
+let nums = [11, 20, 35, 42, 50, 67, 80];
+
+for (let i = 0; i < nums.length; i++) {
+    if (nums[i] % 2 === 0) {
+        console.log(nums[i]);
+    }
+}
+
+
+let studentDetails = [
+    { name: "Sonia", mark: 85 },
+    { name: "Priya", mark: 75 },
+    { name: "Divya", mark: 90 },
+    { name: "Anu", mark: 65 },
+    { name: "Kavi", mark: 88 }
+];
+
+for (let i = 0; i < studentDetails.length; i++) {
+    if (studentDetails[i].mark > 80) {
+        console.log(studentDetails[i].name);
+    }
+}
+
+
+
+let add = (a, b) => {
+    return a + b;
+};
+
+console.log(add(10, 20));
+
+
+
+let studentMessage = (name, mark) => {
+    return "Student Name: " + name + ", Mark: " + mark;
+};
+
+console.log(studentMessage("Sonia", 85));
+    </script>
+</body>

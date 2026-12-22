@@ -1,0 +1,10 @@
+.container {
+    text-align: center;
+    padding: 30px;
+}
+ .components {
+    display:flex;
+    align-items: center;
+    gap:20px;
+ }
+  

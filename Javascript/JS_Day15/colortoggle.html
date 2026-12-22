@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Color Toggle</title>
+
+    <style>
+        #box {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+        }
+
+        .green {
+            background-color: green !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="box"></div>
+    <br>
+
+    <button id="colorBtn">Change Color</button>
+
+    <script>
+        let box = document.getElementById("box");
+        let button = document.getElementById("colorBtn");
+
+        button.addEventListener("click", function () {
+            box.classList.toggle("green");
+        });
+    </script>
+
+</body>
+</html>

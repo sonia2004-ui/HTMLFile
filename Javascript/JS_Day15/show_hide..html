@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show Hide</title>
+
+    <style>
+        #content {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: all 0.5s ease;
+        }
+
+        #content.show {
+            max-height: 100px;
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <p id="content">This is my paragraph content.</p>
+    <button id="toggleBtn">Show / Hide</button>
+
+    <script>
+        let content = document.getElementById("content");
+        let button = document.getElementById("toggleBtn");
+
+        button.addEventListener("click", function () {
+            content.classList.toggle("show");
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+<script>
+    
+
+function add(a, b) {
+    return a + b;
+}
+
+console.log(add(10, 20));
+
+
+
+
+function evenNumbers(n) {
+    for (let i = 1; i <= n; i++) {
+        if (i % 2 === 0) {
+            console.log(i);
+        }
+    }
+}
+
+evenNumbers(20);
+
+
+
+
+let factorial = (n) => {
+    let result = 1;
+
+    for (let i = 1; i <= n; i++) {
+        result = result * i;
+    }
+
+    return result;
+};
+
+console.log("Factorial:", factorial(5));
+
+
+var globalVar = "Global";
+
+function myFunction() {
+    var functionVar = "Function";
+
+    console.log(globalVar);
+    console.log(functionVar);
+
+    if (true) {
+        let blockLet = "Block Let";
+        const blockConst = "Block Const";
+
+        console.log(blockLet);
+        console.log(blockConst);
+    }
+}
+
+myFunction();
+
+
+
+
+
+console.log(varValue);
+var varValue = 10;
+
+
+
+try {
+    console.log(letValue);
+    let letValue = 20;
+} catch (error) {
+    console.log("let: Cannot access before initialization");
+}
+
+try {
+    console.log(constValue);
+    const constValue = 30;
+} catch (error) {
+    console.log("const: Cannot access before initialization");
+}
+
+
+
+
+greet();
+
+function greet() {
+    console.log("Hello from function");
+}
+</script>

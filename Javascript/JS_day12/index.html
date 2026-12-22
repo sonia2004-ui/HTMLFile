@@ -1,0 +1,45 @@
+<script>
+    let numbers = [10, 20, 30, 40, 50];
+
+numbers.push(60);
+numbers.push(70);
+numbers.push(80);
+
+console.log(numbers);
+</script>
+<script>
+    let fruits = ["Apple", "Mango", "Orange", "Banana", "Grapes", "Papaya"];
+
+let removed1 = fruits.pop();
+let removed2 = fruits.pop();
+
+console.log("Removed:", removed1, removed2);
+console.log("Final Array:", fruits);
+</script>
+
+<script>
+    let numbers = [10, 20, 30, 40, 50];
+
+numbers.push(60);
+numbers.push(70);
+numbers.push(80);
+
+console.log(numbers);
+</script>
+
+<script>
+    let students = ["Arun", "Bala", "Kumar", "Ravi", "Priya"];
+
+students.forEach(function(name, index) {
+    console.log((index + 1) + ". " + name);
+});
+</script>
+<script>
+    let numbers1 = [10, 20, 30, 40, 50];
+
+let result = numbers.map(function(num) {
+    return num * 2;
+});
+
+console.log(result);
+</script>

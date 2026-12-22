@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Card Toggle</title>
+
+    <style>
+        .card {
+            width: 300px;
+            padding: 20px;
+            border: 1px solid gray;
+            border-radius: 10px;
+        }
+
+        .card img {
+            width: 100%;
+        }
+
+        #details {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: all 0.5s ease;
+        }
+
+        #details.show {
+            max-height: 100px;
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <img src="../JS_Day15/image07.jpg" alt="Nature Image">
+
+        <h2>Beautiful flower</h2>
+
+        <div id="details">
+            <p>
+                This is a beautiful flower card with additional details.
+            </p>
+        </div>
+
+        <button id="detailsBtn">Show Details</button>
+
+    </div>
+
+    <script>
+        let details = document.getElementById("details");
+        let button = document.getElementById("detailsBtn");
+
+        button.addEventListener("click", function () {
+
+            details.classList.toggle("show");
+
+            if (details.classList.contains("show")) {
+                button.textContent = "Hide Details";
+            } else {
+                button.textContent = "Show Details";
+            }
+
+        });
+    </script>
+
+</body>
+</html>

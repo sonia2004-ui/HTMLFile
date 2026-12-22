@@ -1,0 +1,70 @@
+<script>
+    
+
+let fruits = ["Apple", "Mango", "Orange", "Banana", "Grapes"];
+
+for (let i = 0; i < fruits.length; i++) {
+    console.log(fruits[i]);
+}
+
+
+
+
+let student = {
+    name: "Sonia",
+    age: 22,
+    course: "JavaScript",
+    mark: 85
+};
+
+console.log(student.name);
+console.log(student.age);
+console.log(student.course);
+console.log(student.mark);
+
+
+let students = [
+    { name: "Sonia", mark: 85 },
+    { name: "Priya", mark: 90 },
+    { name: "Divya", mark: 78 }
+];
+
+for (let i = 0; i < students.length; i++) {
+    console.log("Name:", students[i].name);
+    console.log("Mark:", students[i].mark);
+}
+
+
+
+
+let studentList = [
+    { name: "Sonia", mark: 85 },
+    { name: "Priya", mark: 90 },
+    { name: "Divya", mark: 78 }
+];
+
+let targetName = "Priya";
+
+for (let i = 0; i < studentList.length; i++) {
+    if (studentList[i].name === targetName) {
+        console.log("Name:", studentList[i].name);
+        console.log("Mark:", studentList[i].mark);
+    }
+}
+
+
+
+
+let employees = [
+    { name: "Sonia", salary: 35000 },
+    { name: "Priya", salary: 45000 },
+    { name: "Divya", salary: 55000 }
+];
+
+for (let i = 0; i < employees.length; i++) {
+    if (employees[i].salary > 40000) {
+        console.log("Name:", employees[i].name);
+        console.log("Salary:", employees[i].salary);
+    }
+}
+</script>
